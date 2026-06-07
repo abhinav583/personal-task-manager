@@ -16,7 +16,7 @@ function App() {
 
       const response =
         await axios.get(
-          "http://localhost:5000/tasks"
+          "https://personal-task-manager-backened.onrender.com/tasks"
         );
 
       setTasks(response.data);
@@ -38,7 +38,7 @@ function App() {
     try {
 
       await axios.post(
-        "http://localhost:5000/tasks",
+        "https://personal-task-manager-backened.onrender.com/tasks",
         task
       );
 
@@ -55,7 +55,7 @@ function App() {
   try {
 
     await axios.delete(
-      `http://localhost:5000/tasks/${id}`
+      `https://personal-task-manager-backened.onrender.com/tasks/${id}`
     );
 
     fetchTasks();
@@ -71,7 +71,7 @@ const toggleTask = async (task) => {
   try {
 
     await axios.put(
-      `http://localhost:5000/tasks/${task.id}`,
+      `https://personal-task-manager-backened.onrender.com/tasks/${task.id}`,
       {
         completed: !task.completed
       }
